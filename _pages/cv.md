@@ -14,7 +14,7 @@ redirect_from:
     <strong style="color: #0f172a;">Curriculum Vitae</strong>
     <p style="margin: 0; font-size: 0.85rem; color: #64748b;">Comprehensive overview of academic training, industry research, publications, and talks.</p>
   </div>
-  <a href="mailto:yogesh.kalakoti@liu.se?subject=Requesting%20Full%20CV" class="pub-btn pub-btn--primary">
+  <a href="mailto:ykalakoti@gmail.com?subject=Requesting%20Full%20CV" class="pub-btn pub-btn--primary">
     <i class="fas fa-envelope"></i> Request Full PDF CV
   </a>
 </div>

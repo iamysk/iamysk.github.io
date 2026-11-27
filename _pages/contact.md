@@ -20,8 +20,8 @@ redirect_from:
     <div class="contact-card__body">
       <h3>Email</h3>
       <p class="contact-card__desc">Best for academic, industry, and research inquiries</p>
-      <a class="contact-card__link" href="mailto:yogesh.kalakoti@liu.se">yogesh.kalakoti@liu.se</a>
-      <span class="contact-card__sub">Alternative: <a href="mailto:ykalakoti@gmail.com">ykalakoti@gmail.com</a></span>
+      <a class="contact-card__link" href="mailto:ykalakoti@gmail.com">ykalakoti@gmail.com</a>
+      <span class="contact-card__sub">Alternative: <a href="mailto:yogesh.kalakoti@liu.se">yogesh.kalakoti@liu.se</a></span>
     </div>
   </div>
 
