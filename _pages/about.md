@@ -57,6 +57,15 @@ Prior to IIT Delhi, I earned my **Bachelor of Technology (B.Tech.) in Biotechnol
 <div class="affil-grid">
   <div class="affil-card">
     <div class="affil-card__logo">
+      <i class="fas fa-briefcase" style="font-size: 1.5rem; color: #2563eb;"></i>
+    </div>
+    <div class="affil-card__text">
+      <strong>Elucidata</strong>
+      <span>Senior Machine Learning Scientist · 2024–Present</span>
+    </div>
+  </div>
+  <div class="affil-card">
+    <div class="affil-card__logo">
       <img src="/images/logo_liu.png" alt="Linköping University" />
     </div>
     <div class="affil-card__text">

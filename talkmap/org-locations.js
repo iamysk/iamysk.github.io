@@ -1,22 +1,12 @@
 var addressPoints = [
   [
-    "Berkeley CA, USA",
-    37.8708393,
-    -122.2728638
+    "Palermo, Italy<br />EMBO Workshop 2022",
+    38.1156879,
+    13.3612671
   ],
   [
-    "London, UK",
-    51.5073219,
-    -0.1276473
-  ],
-  [
-    "San Francisco, California",
-    37.7792808,
-    -122.4192362
-  ],
-  [
-    "Los Angeles, CA",
-    34.0543942,
-    -118.2439408
+    "Tällberg, Sweden<br />SWEPROT 2025",
+    60.8206,
+    14.9961
   ]
 ];

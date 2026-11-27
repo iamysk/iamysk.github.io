@@ -92,12 +92,17 @@ redirect_from:
 
 ## Selected Publications
 
+<ul>
 {% for post in site.publications reversed %}
-  {% include archive-single.html %}
+  {% include archive-single-cv.html %}
 {% endfor %}
+</ul>
   
 ## Selected Talks & Presentations
 
+<ul>
 {% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+  {% include archive-single-talk-cv.html %}
 {% endfor %}
+</ul>
+
