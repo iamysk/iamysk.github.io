@@ -1,14 +1,17 @@
 ---
-title: "AFsample3: Generating and selecting multiple conformational states with Alphafold3"
+title: "AFsample3 generates and selects multiple conformational states with AlphaFold3"
 collection: publications
 permalink: /publication/2026-01-17-afsample3-conformational-states
-excerpt: "Accurately capturing the conformational diversity of proteins is essential for understanding their mechanisms and functions. We present AFsample3 to generate and select diverse conformational states using AlphaFold3."
-date: 2026-01-17
-venue: "bioRxiv"
-paperurl: "https://doi.org/10.64898/2026.01.16.699904"
-citation: 'Kalakoti, Y., Korsunsky, A. M., Wallner, B. (2026). "AFsample3: Generating and selecting multiple conformational states with Alphafold3." <i>bioRxiv</i>.'
+excerpt: "AFsample3 introduces multiple sequence alignment perturbations and exploits AlphaFold3 diffusion sampling to generate and select diverse protein conformational states and dynamic ensembles without retraining."
+date: 2026-11-25
+venue: "Communications Biology"
+paperurl: "https://doi.org/10.1038/s42003-026-11284-8"
+citation: 'Kalakoti, Y., Korsunsky, A. M., Wallner, B. (2026). "AFsample3 generates and selects multiple conformational states with AlphaFold3." <i>Communications Biology</i>. https://doi.org/10.1038/s42003-026-11284-8'
 ---
 
-Accurately capturing the conformational diversity of proteins is essential for understanding their mechanisms and functions. We present AFsample3 to generate and select diverse conformational states using AlphaFold3.
+Accurately capturing the conformational diversity of proteins is essential for understanding their mechanisms and functions. We present **AFsample3** to generate and select diverse conformational states using AlphaFold3 without retraining the network.
 
-[Access publication / DOI](https://doi.org/10.64898/2026.01.16.699904)
+* [Access Publication in Nature Communications Biology](https://doi.org/10.1038/s42003-026-11284-8)
+* [Code Repository on GitHub](https://github.com/wallnerlab/afsample3)
+* [Read our Blog Post Overview](/blog/afsample3-published-in-communications-biology/)
+

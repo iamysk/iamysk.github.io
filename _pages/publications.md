@@ -35,7 +35,7 @@ author_profile: true
     </p>
     <ul class="research-theme-card__findings">
       <li>
-        <strong>Overcoming Single-State Prediction:</strong> Standard AlphaFold models predict a single rigid conformation. Developed <em>AFsample2</em> (<em>Communications Biology</em>, 2025) and <em>AFsample3</em> (<em>bioRxiv</em>, 2026), proving that targeted MSA subsampling and diffusion scaling enable AlphaFold to sample conformational ensembles matching experimental NMR/X-ray alternative states.
+        <strong>Overcoming Single-State Prediction:</strong> Standard AlphaFold models predict a single rigid conformation. Developed <em>AFsample2</em> (<em>Communications Biology</em>, 2025) and <em>AFsample3</em> (<em>Communications Biology</em>, 2026), proving that targeted MSA subsampling and diffusion scaling enable AlphaFold to sample conformational ensembles matching experimental NMR/X-ray alternative states.
       </li>
       <li>
         <strong>State Selection & Ranking:</strong> Engineered automated clustering and scoring metrics to filter and select biologically relevant, high-confidence conformational states from generative candidate distributions.

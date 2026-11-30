@@ -23,7 +23,7 @@ redirect_from:
 
 I am a **Senior Machine Learning Scientist at [Elucidata](https://elucidata.io/)**, developing AI/ML workflows for biomedical data, structural modeling, and drug discovery.
 
-Previously, I was a postdoctoral fellow supported by the **Wenner-Gren Foundation** in the [Bioinformatics Division (BIOIN)](https://liu.se/en/organisation/liu/ifm/bioin) at [Linköping University, Sweden](https://liu.se/), working with [Prof. Björn Wallner](https://liu.se/en/employee/bjowa51). Our work focused on computational modeling of protein conformational landscapes, leading to tools such as [AFsample2](https://github.com/iamysk/AFsample2) (*Communications Biology*, 2025) and [AFsample3](https://doi.org/10.64898/2026.01.16.699904) (*bioRxiv*, 2026) for predicting dynamic conformational states and structural ensembles with AlphaFold.
+Previously, I was a postdoctoral fellow supported by the **Wenner-Gren Foundation** in the [Bioinformatics Division (BIOIN)](https://liu.se/en/organisation/liu/ifm/bioin) at [Linköping University, Sweden](https://liu.se/), working with [Prof. Björn Wallner](https://liu.se/en/employee/bjowa51). Our work focused on computational modeling of protein conformational landscapes, leading to tools such as [AFsample2](https://github.com/iamysk/AFsample2) (*Communications Biology*, 2025) and [AFsample3](https://doi.org/10.1038/s42003-026-11284-8) (*Communications Biology*, 2026) for predicting dynamic conformational states and structural ensembles with AlphaFold.
 
 I completed my Ph.D. at the [Indian Institute of Technology Delhi (IIT Delhi)](https://home.iitd.ac.in/) in 2023 under the supervision of [Prof. Durai Sundar](https://web.iitd.ac.in/~sundar/index.html). My doctoral research developed deep learning methods that integrate multi-omics datasets for clinical prognosis modeling and drug-target interaction (DTI) discovery—including [TransDTI](https://github.com/iamysk/TransDTI) (*ACS Omega*, 2022) and [SurvCNN](https://doi.org/10.3390/cancers13133106) (*Cancers*, 2021).
 
@@ -33,9 +33,9 @@ Prior to IIT Delhi, I earned my **Bachelor of Technology (B.Tech.) in Biotechnol
 
 <div class="news-timeline">
   <div class="news-item">
-    <span class="news-date">Jan 2026</span>
+    <span class="news-date">Nov 2026</span>
     <div class="news-content">
-      Preprint released: <strong>AFsample3: Generating and selecting multiple conformational states with Alphafold3</strong> on <em>bioRxiv</em>.
+      Paper published in <em>Nature Communications Biology</em>: <strong><a href="https://doi.org/10.1038/s42003-026-11284-8">AFsample3 generates and selects multiple conformational states with AlphaFold3</a></strong>. Read our <a href="/blog/afsample3-published-in-communications-biology/">blog post overview</a>.
     </div>
   </div>
   <div class="news-item">

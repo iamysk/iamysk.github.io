@@ -34,6 +34,8 @@
             {% assign is_active = true %}
           {% elsif link.url == '/talks/' and page.url contains '/talks/' %}
             {% assign is_active = true %}
+          {% elsif link.url == '/blog/' and (page.collection == 'posts' or page.url contains '/blog/') %}
+            {% assign is_active = true %}
           {% endif %}
           <li class="nav-menu__item">
             <a class="nav-menu__link{% if is_active %} is-active{% endif %}" href="{{ link_path }}">{{ link.title }}</a>

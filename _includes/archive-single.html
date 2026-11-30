@@ -29,9 +29,17 @@
     <div style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem; flex-wrap: wrap;">
       {% if post.venue %}
         <span style="background: #eff6ff; color: #1d4ed8; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 9999px; letter-spacing: 0.01em;">{{ post.venue }}</span>
+      {% elsif post.collection == 'posts' and post.categories %}
+        <span style="background: #eff6ff; color: #1d4ed8; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 9999px; letter-spacing: 0.01em;">{{ post.categories | first | capitalize }}</span>
       {% endif %}
       {% if post.date %}
-        <span style="background: #f1f5f9; color: #475569; font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.55rem; border-radius: 9999px;">{{ post.date | default: "1900-01-01" | date: "%Y" }}</span>
+        <span style="background: #f1f5f9; color: #475569; font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.55rem; border-radius: 9999px;">
+          {% if post.collection == 'posts' %}
+            {{ post.date | date: "%B %d, %Y" }}
+          {% else %}
+            {{ post.date | default: "1900-01-01" | date: "%Y" }}
+          {% endif %}
+        </span>
       {% endif %}
     </div>
 
@@ -62,7 +70,11 @@
         </a>
       {% endif %}
       <a href="{{ base_path }}{{ post.url }}" class="pub-btn pub-btn--secondary" rel="permalink">
-        <i class="fas fa-file-alt" aria-hidden="true"></i> Details
+        {% if post.collection == 'posts' %}
+          <i class="fas fa-book-open" aria-hidden="true"></i> Read Article
+        {% else %}
+          <i class="fas fa-file-alt" aria-hidden="true"></i> Details
+        {% endif %}
       </a>
     </div>
 
